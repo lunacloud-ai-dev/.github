@@ -1,12 +1,33 @@
-## Hi there 👋
+# Open tools for the age of AI
 
-<!--
+**lunacloud** is an AI lab initiative. We build an MIT-licensed portfolio of tools for AI-assisted development and next-generation software engineering.
 
-**Here are some ideas to get you started:**
+Every project is a deliberate exercise: sharpen real skills, apply an engineering mindset, and leave room for creativity.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+🌐 **[lunacloud.dev](https://lunacloud.dev)**
+
+## Developers
+
+For people who build software and work with AI assistants every day.
+
+| Tool | What it does | Status | Links |
+| --- | --- | --- | --- |
+| **CodePicture** | Turns a pull request into a diagram: which functions the change adds, changes or deletes, who calls them, and what they call. | Released | [Site](https://codepicture.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/code-picture) |
+| **PromptSuite** | A local-first toolkit for Claude Code and GitHub Copilot. It compacts noisy context, manages reusable prompt templates, blocks secret and PII leaks, and measures local token usage, all offline. | Released | [Site](https://promptsuite.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/prompt-suite) |
+| **MyBot** | Being built to draft replies to email and chat messages in your own style. It masks the names on your list on your computer before text reaches your AI tool, though it can miss some. You review and send every message. | Early development, not ready to use | [Site](https://lunacloud-ai-dev.github.io/mybot/) |
+
+## Academic
+
+For instructors who write exams, grade homework and review student work.
+
+| Tool | What it does | Status | Links |
+| --- | --- | --- | --- |
+| **Exam Assistant** | Turns your lecture slides into a printable exam, a matching answer key, and a review report that shows which slide supports each question. | First version, teaching staff only | [Site](https://lunacloud-ai-dev.github.io/exam-assistant/) |
+| **Grading Assistant** | Builds the rubric with you, grades homework, quizzes and exams at the strictness you choose, and tells each student why they got their grade. | Coming soon | [Site](https://lunacloud-ai-dev.github.io/grading-assistant/) |
+| **AI Triage Scorer** | Checks student homework for signs of AI use and returns a 0–100 Triage Risk Score with cited evidence. The score sets the order of review. It is not proof of authorship. | Coming soon | [Site](https://lunacloud-ai-dev.github.io/ai-triage-scorer/) |
+
+## How we work
+
+- **Open by default.** Every released tool is MIT licensed. Use it, fork it, learn from it.
+- **Engineering mindset.** Clear trade-offs, tested edge cases, secure defaults.
+- **Creativity.** Fresh angles on everyday developer problems.
