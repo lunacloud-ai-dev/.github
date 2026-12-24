@@ -1,5 +1,8 @@
 # Open tools for the age of AI
 
+> [!WARNING]
+> **Alpha software.** All tools here are in the alpha stage, under active development and not production ready. Do not use them in real systems.
+
 **lunacloud** is an AI lab initiative. We build an MIT-licensed portfolio of tools for AI-assisted development and next-generation software engineering.
 
 Every project is a deliberate exercise: sharpen real skills, apply an engineering mindset, and leave room for creativity.
@@ -34,4 +37,10 @@ For instructors who write exams, grade homework and review student work.
 
 ---
 
-© 2027 lunacloud. lunacloud is not affiliated with Claude or Gemini.
+© 2027 lunacloud · Released tools are under the MIT License
+
+lunacloud is not affiliated with Claude or Gemini. Claude is a trademark of Anthropic; Gemini is a trademark of Google.
+
+AI output can be wrong; review it before use.
+
+Contact: [contact@lunacloud.dev](mailto:contact@lunacloud.dev)
