@@ -31,3 +31,7 @@ For instructors who write exams, grade homework and review student work.
 - **Open by default.** Every released tool is MIT licensed. Use it, fork it, learn from it.
 - **Engineering mindset.** Clear trade-offs, tested edge cases, secure defaults.
 - **Creativity.** Fresh angles on everyday developer problems.
+
+---
+
+© 2027 lunacloud. lunacloud is not affiliated with Claude or Gemini.
