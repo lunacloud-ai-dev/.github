@@ -1,7 +1,7 @@
 # Open tools for the age of AI
 
 > [!WARNING]
-> **Alpha software.** All tools here are in the alpha stage, under active development and not production ready. Do not use them in real systems.
+> **Alpha software.** All tools here are in the alpha stage, under active development and not production ready. They still need testing and review. Do not use them in real systems.
 
 **lunacloud** is an AI lab initiative. We build an MIT-licensed portfolio of tools for AI-assisted development and next-generation software engineering.
 
@@ -15,8 +15,8 @@ For people who build software and work with AI assistants every day.
 
 | Tool | What it does | Status | Links |
 | --- | --- | --- | --- |
-| **CodePicture** | Turns a pull request into a diagram: which functions the change adds, changes or deletes, who calls them, and what they call. | Released | [Site](https://codepicture.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/code-picture) |
-| **PromptSuite** | A local-first toolkit for Claude Code and GitHub Copilot. It compacts noisy context, manages reusable prompt templates, blocks secret and PII leaks, and measures local token usage, all offline. | Released | [Site](https://promptsuite.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/prompt-suite) |
+| **CodePicture** | Turns a pull request into a diagram: which functions the change adds, changes or deletes, who calls them, and what they call. | Alpha, needs testing and review | [Site](https://codepicture.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/code-picture) |
+| **PromptSuite** | A local-first toolkit for Claude Code and GitHub Copilot. It compacts noisy context, manages reusable prompt templates, blocks secret and PII leaks, and measures local token usage, all offline. | Alpha, needs testing and review | [Site](https://promptsuite.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/prompt-suite) |
 | **MyBot** | Being built to draft replies to email and chat messages in your own style. It masks the names on your list on your computer before text reaches your AI tool, though it can miss some. You review and send every message. | Early development, not ready to use | [Site](https://lunacloud-ai-dev.github.io/mybot/) |
 
 ## Academic
@@ -31,13 +31,13 @@ For instructors who write exams, grade homework and review student work.
 
 ## How we work
 
-- **Open by default.** Every released tool is MIT licensed. Use it, fork it, learn from it.
+- **Open by default.** Every open-source tool here is MIT licensed. Use it, fork it, learn from it.
 - **Engineering mindset.** Clear trade-offs, tested edge cases, secure defaults.
 - **Creativity.** Fresh angles on everyday developer problems.
 
 ---
 
-© 2027 lunacloud · Released tools are under the MIT License
+© 2027 lunacloud · Open-source tools are under the MIT License
 
 lunacloud is not affiliated with Claude or Gemini. Claude is a trademark of Anthropic; Gemini is a trademark of Google.
 
