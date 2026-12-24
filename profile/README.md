@@ -1,7 +1,7 @@
 # Open tools for the age of AI
 
 > [!WARNING]
-> **Alpha software.** All tools here are in the alpha stage, under active development and not production ready. They still need testing and review. Do not use them in real systems (work machines, production environments, etc.).
+> **Alpha software.** All tools here are in the alpha stage, under active development and not production ready. They still need testing and review. Do not use them in real systems (work machines, production environments, etc.). Use of these tools is solely the user's responsibility.
 
 **lunacloud** is an AI lab initiative. We build an MIT-licensed portfolio of tools for AI-assisted development and next-generation software engineering.
 
