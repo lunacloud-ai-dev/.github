@@ -22,13 +22,14 @@ For people who build software and work with AI assistants every day.
 
 ## Academic
 
-For instructors who write exams, grade homework and review student work.
+For instructors who prepare lectures, write exams, grade homework and review student work.
 
 | Tool | What it does | Status | Links |
 | --- | --- | --- | --- |
 | **Exam Assistant** | Turns your lecture slides into a printable exam, a matching answer key, and a review report that shows which slide supports each question. | First version, teaching staff only | [Site](https://lunacloud-ai-dev.github.io/exam-assistant/) |
 | **Grading Assistant** | Builds the rubric with you, grades homework, quizzes and exams at the strictness you choose, and tells each student why they got their grade. | Coming soon | [Site](https://lunacloud-ai-dev.github.io/grading-assistant/) |
 | **AI Triage Scorer** | Checks student homework for signs of AI use and returns a 0–100 Triage Risk Score with cited evidence. The score sets the order of review. It is not proof of authorship. | Coming soon | [Site](https://lunacloud-ai-dev.github.io/ai-triage-scorer/) |
+| **Course Assistant** | Being built to turn a topic and your documents into an editable PowerPoint lecture deck with speaker notes, and a report of what was corrected or left out. Every fact needs a credible source. | In development, not available yet | [Site](https://lunacloud-ai-dev.github.io/course-assistant/) |
 
 ## How we work
 
