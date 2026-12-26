@@ -18,6 +18,7 @@ For people who build software and work with AI assistants every day.
 | **CodePicture** | Turns a pull request into a diagram: which functions the change adds, changes or deletes, who calls them, and what they call. | Alpha, needs testing and review | [Site](https://codepicture.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/code-picture) |
 | **PromptSuite** | A local-first toolkit for Claude Code and GitHub Copilot. It compacts noisy context, manages reusable prompt templates, blocks secret and PII leaks, and measures local token usage, all offline. | Alpha, needs testing and review | [Site](https://promptsuite.lunacloud.dev/) · [Source](https://github.com/lunacloud-ai-dev/prompt-suite) |
 | **MyBot** | Being built to draft replies to email and chat messages in your own style. It masks the names on your list on your computer before text reaches your AI tool, though it can miss some. You review and send every message. | Early development, not ready to use | [Site](https://lunacloud-ai-dev.github.io/mybot/) |
+| **flightbox** | The vault for your AI coding sessions in Claude Code, Copilot CLI and VS Code. It records what was done and what happened as a consequence, keeps the record on your computer, and lets you detect later changes to it. | Alpha, first version | [Site](https://lunacloud-ai-dev.github.io/flightbox/) |
 
 ## Academic
 
