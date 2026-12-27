@@ -20,7 +20,7 @@ For people who build software and work with AI assistants every day.
 | **Reply** | First named MyBot. Being built to draft replies to email and chat messages in your own style. It masks the names on your list on your computer before text reaches your AI tool, though it can miss some. You review and send every message. | Early development, not ready to use | [Site](https://lunacloud-ai-dev.github.io/mybot/) |
 | **FlightBox** | The vault for your AI coding sessions in Claude Code, Copilot CLI and VS Code. It records what was done and what happened as a consequence, keeps the record on your computer, and lets you detect later changes to it. | Alpha, first version | [Site](https://lunacloud-ai-dev.github.io/flightbox/) |
 
-## Academic
+## Academics
 
 For instructors who prepare lectures, write exams, grade homework and review student work.
 
