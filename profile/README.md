@@ -26,10 +26,10 @@ For instructors who prepare lectures, write exams, grade homework and review stu
 
 | Tool | What it does | Status | Links |
 | --- | --- | --- | --- |
-| **ExamAssistant** | Turns your lecture slides into a printable exam, a matching answer key, and a review report that shows which slide supports each question. | Alpha, teaching staff only | [Site](https://lunacloud-ai-dev.github.io/edu-exams/) |
-| **ScoringAssistant** | First named Grading Assistant. Builds the rubric with you, grades homework, quizzes and exams at the strictness you choose, and tells each student why they got their grade. | Alpha, coming soon | [Site](https://lunacloud-ai-dev.github.io/edu-score/) |
-| **ScreeningAssistant** | First named AI Triage Scorer. Checks student homework for signs of AI use and returns a 0–100 Triage Risk Score and an A–F authenticity grade, with cited evidence. The score and grade set the order of review. They are not proof of authorship. | Alpha, coming soon | [Site](https://lunacloud-ai-dev.github.io/edu-screen/) |
-| **SlideAssistant** | First named Course Assistant. Turns a topic and your documents into an editable PowerPoint lecture deck with speaker notes, and a report of what was corrected or left out. Every fact needs a credible source. | Alpha, for instructors | [Site](https://lunacloud-ai-dev.github.io/edu-slides/) |
+| **ExamAssistant** | Turns your lecture slides into a printable exam, a matching answer key, and a review report that shows which slide supports each question. | Alpha, for instructors only | [Site](https://lunacloud-ai-dev.github.io/edu-exams/) |
+| **ScoringAssistant** | First named Grading Assistant. Builds the rubric with you, grades homework, quizzes and exams at the strictness you choose, and tells each student why they got their grade. | Alpha, for instructors only | [Site](https://lunacloud-ai-dev.github.io/edu-score/) |
+| **ScreeningAssistant** | First named AI Triage Scorer. Checks student homework for signs of AI use and returns a 0–100 Triage Risk Score and an A–F authenticity grade, with cited evidence. The score and grade set the order of review. They are not proof of authorship. | Alpha, for instructors only | [Site](https://lunacloud-ai-dev.github.io/edu-screen/) |
+| **SlideAssistant** | First named Course Assistant. Turns a topic and your documents into an editable PowerPoint lecture deck with speaker notes, and a report of what was corrected or left out. Every fact needs a credible source. | Alpha, for instructors only | [Site](https://lunacloud-ai-dev.github.io/edu-slides/) |
 
 ## How we work
 
