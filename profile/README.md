@@ -15,10 +15,10 @@ For people who build software and work with AI assistants every day.
 
 | Tool | What it does | Status | Links |
 | --- | --- | --- | --- |
+| **FlightBox** | The vault for your AI coding sessions in Claude Code, Copilot CLI and VS Code. It records what was done and what happened as a consequence, keeps the record on your computer, and lets you detect later changes to it. | Alpha, needs testing and review | [Site](https://lunacloud-ai-dev.github.io/flightbox/) · [Source](https://github.com/lunacloud-ai-dev/flightbox) |
 | **CodePicture** | Turns a pull request into a diagram: which functions the change adds, changes or deletes, who calls them, and what they call. | Alpha, needs testing and review | [Site](https://lunacloud-ai-dev.github.io/codepicture/) · [Source](https://github.com/lunacloud-ai-dev/codepicture) |
 | **PromptSuite** | A local-first toolkit for Claude Code and GitHub Copilot. It compacts noisy context, manages reusable prompt templates, blocks secret and PII leaks, and measures local token usage, all offline. | Alpha, needs testing and review | [Site](https://lunacloud-ai-dev.github.io/prompt-suite/) · [Source](https://github.com/lunacloud-ai-dev/prompt-suite) |
-| **Reply** | First named MyBot. Being built to draft replies to email and chat messages in your own style. It masks the names on your list on your computer before text reaches your AI tool, though it can miss some. You review and send every message. | Alpha, not ready to use | [Site](https://lunacloud-ai-dev.github.io/reply/) |
-| **FlightBox** | The vault for your AI coding sessions in Claude Code, Copilot CLI and VS Code. It records what was done and what happened as a consequence, keeps the record on your computer, and lets you detect later changes to it. | Alpha, needs testing and review | [Site](https://lunacloud-ai-dev.github.io/flightbox/) |
+| **Reply** | First named MyBot. Being built to draft replies to email and chat messages in your own style. It masks the names on your list on your computer before text reaches your AI tool, though it can miss some. You review and send every message. | Alpha, not ready to use | [Site](https://lunacloud-ai-dev.github.io/reply/) · [Source](https://github.com/lunacloud-ai-dev/reply) |
 
 ## Academics
 
